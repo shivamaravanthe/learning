@@ -81,6 +81,9 @@ New pricing rules can be added by implementing the interface without changing ex
 
 ## L — Liskov Substitution Principle (LSP)
 
+When extending a class, remember that you should be
+able to pass objects of the subclass in place of objects of
+the parent class without breaking the client code.
 Objects of a derived type should be replaceable with objects of the base type without affecting correctness.
 
 ### Good Example
